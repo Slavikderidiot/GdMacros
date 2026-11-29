@@ -9,6 +9,7 @@
 | [README.md](https://github.com/Slavikderidiot/GdMacros/blob/main/README.md)       | Fixed                       | Changed the README.md to fix the Repo link                                                                                                       |
 | [Changelog.md](https://github.com/Slavikderidiot/GdMacros/blob/main/Changelog.md) | Changed                     | Changed the formatting of README.md and Changelog.md because it Kinda pissed me off how it was formatted.                                        |
 | [Changelog.md](https://github.com/Slavikderidiot/GdMacros/blob/main/Changelog.md) | Added                       | Added Titles for every **Big** change        [Example](https://github.com/Slavikderidiot/GdMacros/edit/main/Changelog.md#an-more-orgenized-repo) |
+| [Wiki](https://github.com/Slavikderidiot/GdMacros/wiki)                           | Added                       | Created and Added Home to the wiki                                                                                                               |
 
 #### 29.11.2026
 
